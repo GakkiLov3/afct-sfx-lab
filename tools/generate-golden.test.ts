@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -10,7 +11,9 @@ import {
   type SfxPresetId,
 } from '../src/lib/sfx';
 
-const OUT = '/Users/gyk/GitHubProjects/afct-sfx-unity/Tests/EditMode/Golden';
+const OUT =
+  process.env.GOLDEN_OUT ??
+  join(homedir(), 'GitHubProjects/afct-sfx-unity/Tests/EditMode/Golden');
 
 const PRESET_ENUM: Record<SfxPresetId, string> = {
   random: 'Random',

@@ -111,7 +111,7 @@ Run it from this repository:
 npx vitest run tools/generate-golden.test.ts
 ```
 
-Caveat: the output path is currently hardcoded to `/Users/gyk/GitHubProjects/afct-sfx-unity/...`.
+Caveat: the output path is currently hardcoded to `~/GitHubProjects/afct-sfx-unity/...`.
 If the sibling checkout moves, update `OUT` or set the Unity repo in the expected place. The Unity
 side has `Tools/generate-golden.sh`, which simply invokes this test with `WEB_REPO` pointing here.
 
