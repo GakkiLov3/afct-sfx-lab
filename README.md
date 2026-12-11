@@ -4,7 +4,7 @@
 
 Sketch, mutate and export retro/procedural sound effects without leaving the browser: 28 presets, two synthesis engines, eight footstep terrains, a full parameter console, a 10-knob FX rack, four export formats and a game-ready package export. Everything renders locally — no audio ever leaves the page.
 
-- Live: <https://sonettogu14.github.io/afct-sfx-lab/>
+- Live: <https://gakkilov3.github.io/afct-sfx-lab/>
 - Based on: [mowangblog/game-sfx-generator-web](https://github.com/mowangblog/game-sfx-generator-web) (GPL-3.0)
 
 ## Highlights
@@ -167,7 +167,7 @@ Extend `SfxFootstepTerrain` + `isFootstepTerrain`, add a `render*Terrain` DSP fu
 
 The included GitHub Actions workflow builds on every push to `main` and publishes `dist/` to GitHub Pages.
 
-1. Push to `SonettoGu14/afct-sfx-lab`.
+1. Push to `GakkiLov3/afct-sfx-lab`.
 2. Repository → Settings → Pages → Source: **GitHub Actions**.
 3. `vite.config.ts` uses `base: '/afct-sfx-lab/'` for builds (dev stays at `/`); change it if you fork under a different repository name.
 
